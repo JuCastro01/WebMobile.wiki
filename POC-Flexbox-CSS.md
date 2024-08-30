@@ -8,12 +8,12 @@
 ### Propriedades:
 
 -As propriedades do flexbox são:
-flex-direction
-flex-wrap
-flex-flow
-justify-content
-align-items
-align-content
+* flex-direction
+* flex-wrap
+* flex-flow
+* justify-content
+* align-items
+* align-content
 
 ```html
 <!DOCTYPE html>
