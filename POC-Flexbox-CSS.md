@@ -1,6 +1,19 @@
 
-### Flexbox/Flexcontainer é uma tag utilizada no CSS para alinhar conteudos, distribuir espaços e criar layouts em um unico bloco mesmo quando as dimenções desses itens é desconhecida.
+### Definição:
 
+-Flexbox/Flexcontainer é uma tag utilizada no CSS para alinhar conteúdos, distribuir espaços e criar layouts em um único bloco mesmo quando as dimensões desses itens é desconhecida.
+
+-Para cria-lo basta definir a configuração "Display" para "flex".
+
+### Propriedades:
+
+-As propriedades do flexbox são:
+flex-direction
+flex-wrap
+flex-flow
+justify-content
+align-items
+align-content
 
 ```html
 <!DOCTYPE html>
