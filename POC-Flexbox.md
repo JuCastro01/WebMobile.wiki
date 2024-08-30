@@ -2,7 +2,8 @@
 
 
 
-`<!DOCTYPE html>
+```
+<!DOCTYPE html>
 <html>
 <head>
 <style>
@@ -34,4 +35,6 @@
   <div>3</div>
 </div>
 </body>
-</html>`
+</html>
+
+```
