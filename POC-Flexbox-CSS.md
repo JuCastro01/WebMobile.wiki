@@ -8,12 +8,12 @@
 ### Propriedades:
 
 -As propriedades do flexbox são:
-* flex-direction
-* flex-wrap
-* flex-flow
-* justify-content
-* align-items
-* align-content
+* flex-direction-> define em qual direção o container empilha os itens.
+* flex-wrap-> especifica se os itens possuem ou não a propriedade "wrap" (de se ajustar a largura da janela).
+* flex-flow-> é um atalho para definir as propriedades flow e wrap de uma vez.
+* justify-content-> usado pala justificar os itens em um container.
+* align-items-> alinha os itens em um container.
+* align-content-> alinha as linhas do container.
 
 ```html
 
