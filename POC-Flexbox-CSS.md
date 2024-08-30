@@ -2,7 +2,7 @@
 ### Flexbox/Flexcontainer é uma tag utilizada no CSS para alinhar conteudos, distribuir espaços e criar layouts em um unico bloco mesmo quando as dimenções desses itens é desconhecida.
 
 
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
