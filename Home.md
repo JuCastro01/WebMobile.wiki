@@ -1,1 +1,1 @@
-Welcome to the WebMobile wiki!
+[README.md](https://github.com/JuCastro01/WebMobile/blob/main/README.md)
