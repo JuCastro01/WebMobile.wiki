@@ -26,6 +26,8 @@ Para executar os codigos com HTML e CSS é necessário ter instalado um navegado
 
 -Asaph Sousa Bastos RA:10223702
 
+-Kevin Yao Ji RA:10364636
+
 <table>
   <tr>
     <td align="center"><a href="https://github.com/JuCastro01"><img style="border-radius: 50%;" src="https://avatars.githubusercontent.com/JuCastro01" width="100px;" alt=""/><br /><sub><b>JuCastro01</b></sub></a><br /><a href="https://github.com/JuCastro01"</a></td>
